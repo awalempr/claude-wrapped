@@ -2,9 +2,7 @@
 
 Your year with Claude, told like Spotify Wrapped. Type `/claude-wrapped` in Claude Code, and it turns the history already on your computer into a story: your hours, top model, most-played skills, your biggest day, the receipts, and your Claude personality, with its own music and a share card at the end.
 
-Presented by AIS. An unofficial fan project, not affiliated with Anthropic or Spotify.
-
-![Claude Wrapped slides: cover, hours, top model, receipts, personality, and the share card](docs/hero.jpg)
+Presented by [@mr.jayawal](https://instagram.com/mr.jayawal). Built on [Nate Herk's claude-wrapped](https://github.com/nateherkai/claude-wrapped) (MIT). An unofficial fan project, not affiliated with Anthropic or Spotify.
 
 ## What you'll get
 
@@ -20,11 +18,6 @@ Up to 23 full-screen slides you tap through like a story, with a soundtrack that
 Along the way it also covers your top projects, Claude's toolbox, your genres, languages, your Claude clock, your biggest day, what your year would have cost at API prices, and roughly where you rank.
 
 At the end you get a 1080x1920 share card in four colors. It leaves out your prompts and project names, so it's safe to post.
-
-| | | | |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/card-1.jpg" width="180" alt="Share card, orange"> | <img src="docs/card-2.jpg" width="180" alt="Share card, purple"> | <img src="docs/card-3.jpg" width="180" alt="Share card, dark"> | <img src="docs/card-4.jpg" width="180" alt="Share card, pink"> |
-
 ## Install
 
 You need [Claude Code](https://claude.com/claude-code) and Node 18 or newer (`node --version`; get it at [nodejs.org](https://nodejs.org)).
@@ -32,7 +25,7 @@ You need [Claude Code](https://claude.com/claude-code) and Node 18 or newer (`no
 **Easiest:** open Claude Code and paste this:
 
 ```
-Install the skill from https://github.com/nateherkai/claude-wrapped into my ~/.claude/skills/claude-wrapped folder
+Install the skill from https://github.com/awalempr/claude-wrapped into my ~/.claude/skills/claude-wrapped folder
 ```
 
 **Or do it yourself:**
@@ -40,13 +33,13 @@ Install the skill from https://github.com/nateherkai/claude-wrapped into my ~/.c
 Mac or Linux:
 
 ```bash
-git clone https://github.com/nateherkai/claude-wrapped ~/.claude/skills/claude-wrapped
+git clone https://github.com/awalempr/claude-wrapped ~/.claude/skills/claude-wrapped
 ```
 
 Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/nateherkai/claude-wrapped "$env:USERPROFILE\.claude\skills\claude-wrapped"
+git clone https://github.com/awalempr/claude-wrapped "$env:USERPROFILE\.claude\skills\claude-wrapped"
 ```
 
 ## Run
@@ -95,4 +88,4 @@ Claude Code deletes sessions older than 30 days by default. To keep a whole year
 
 ## License
 
-MIT. The AIS logo in `assets/` is a trademark of AI Automation Society and isn't covered by the license.
+MIT. Original project © 2026 Nate Herk ([nateherkai/claude-wrapped](https://github.com/nateherkai/claude-wrapped)). This fork swaps the presented-by branding for mr.jayawal; the JA logo in `assets/` is Jay Awal's mark and isn't covered by the license.

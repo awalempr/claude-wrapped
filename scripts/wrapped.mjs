@@ -379,8 +379,8 @@ const tpl = fs.readFileSync(path.join(SKILL, 'assets', 'template.html'), 'utf8')
 const b64 = f => fs.readFileSync(path.join(SKILL, 'assets', f)).toString('base64');
 const html = tpl
   .replace('/*__WRAPPED_DATA__*/null', JSON.stringify(data).replace(/</g, '\\u003c'))
-  .replaceAll('__AIS_LOGO_DARK__', 'data:image/png;base64,' + b64('ais-logo-on-dark.png'))
-  .replaceAll('__AIS_LOGO_LIGHT__', 'data:image/png;base64,' + b64('ais-logo-on-light.png'));
+  .replaceAll('__LOGO_DARK__', 'data:image/png;base64,' + b64('presented-on-dark.png'))
+  .replaceAll('__LOGO_LIGHT__', 'data:image/png;base64,' + b64('presented-on-light.png'));
 const htmlPath = path.join(OUT_DIR, `claude-wrapped-${YEAR}.html`);
 fs.writeFileSync(htmlPath, html);
 
